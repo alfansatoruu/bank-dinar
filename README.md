@@ -1,16 +1,71 @@
-# React + Vite
+# Bank Dinar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Website PT BPRS Dinar Ashri (Bank Dinar), bank syariah yang melayani masyarakat Nusa Tenggara Barat. Dibuat dengan React dan Vite.
 
-Currently, two official plugins are available:
+## Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**[Buka demo website](https://6b2e320cafd08c64697b5fc7--bank-dinar.netlify.app/)**
 
-## React Compiler
+> Situs ini masih dalam pengembangan. Sebagian teks dan foto masih berupa contoh.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Fitur
 
-## Expanding the ESLint configuration
+- Informasi produk, layanan, dan deposito
+- Simulasi tabungan
+- Kurs mata uang (kurs referensi pasar, bukan kurs transaksi Bank Dinar)
+- Daftar kantor beserta peta
+- Beasiswa, CSR dan zakat, berita, serta edukasi keuangan
+- Dua bahasa: Indonesia dan Inggris
+- Tampilan menyesuaikan HP, tablet, dan desktop
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Menjalankan di komputer
+
+Siapkan [Node.js](https://nodejs.org) versi LTS, lalu jalankan:
+
+```bash
+git clone https://github.com/alfansatoruu/bank-dinar.git
+cd bank-dinar
+npm install
+npm run dev
+```
+
+Buka alamat yang muncul di terminal.
+
+| Perintah | Kegunaan |
+|---|---|
+| `npm run dev` | Menjalankan server pengembangan |
+| `npm run build` | Membuat versi produksi di folder `dist` |
+| `npm run preview` | Melihat hasil build |
+
+## Struktur folder
+
+```
+public/          gambar, data JSON, dan terjemahan
+src/
+  components/    komponen yang dipakai ulang
+  pages/         halaman
+  data/          isi teks
+  hooks/         React hooks
+  styles/        CSS
+  bahasa.js      pengaturan bahasa
+```
+
+## Mengubah isi situs
+
+| Isi | File |
+|---|---|
+| Produk dan layanan | `public/produk/produk.json` |
+| Banner promo | `public/iklan/iklan.json` |
+| Bukti penyaluran CSR | `public/csr/bukti.json` |
+| Penghargaan | `public/penghargaan/penghargaan.json` |
+| Data umum | `public/data/isi.json` |
+| Terjemahan Inggris | `public/bahasa/en.json` |
+
+Setiap teks Indonesia yang baru perlu ditambahkan juga ke `en.json`.
+
+## Deploy
+
+Situs di-deploy ke Netlify dengan pengaturan berikut:
+
+- Build command: `npm run build`
+- Publish directory: `dist`
