@@ -1,0 +1,144 @@
+/* Warna, ukuran, tipografi, dan animasi dasar */
+:root {
+  --navy: #25427a;
+  --laut: #2e4d89;
+  --kaca: #ffffffc7;
+  /* kaca di latar terang */
+  --kaca-gelap: #ffffff47;
+  /* kaca di latar gelap */
+  --tepi-kaca: #25427a38;
+  /* garis tepi agar kaca putih terlihat */
+  --bayang-kaca: inset 0 1px 0 #fff, 0 8px 22px #25427a24;
+  --kuning: #ffdc85;
+  --teks: #12262b;
+  --teks-lembut: #475569;
+  --latar: #f5f8fc;
+  --garis: #25427a14;
+  --abu: #e9eef7;
+  /* latar gambar */
+  --teks-terang: #dbe4f5;
+  /* teks di latar gelap */
+  --bayang: 0 1px 3px #25427a0a, 0 12px 32px #25427a0f;
+  --bayang-angkat: 0 20px 44px #25427a1f;
+  --radius-kecil: 14px;
+  --radius: 22px;
+  --radius-besar: 32px;
+  --mulus: cubic-bezier(.2, .7, .2, 1);
+  --tepi: max(6vw, calc((100% - 1160px) / 2));
+  --ruang: clamp(56px, 8vw, 96px);
+  /* jarak atas-bawah tiap bagian */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  font: 17px/1.65 Figtree, system-ui, sans-serif;
+  color: var(--teks);
+  background: var(--latar);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+strong,
+.logo {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  line-height: 1.15;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 6vw, 4.6rem);
+  letter-spacing: -.035em;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+input,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3 {
+  overflow-wrap: break-word;
+}
+
+:focus-visible {
+  outline: 3px solid var(--kuning);
+  outline-offset: 3px;
+}
+
+@keyframes pudar {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes naik {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@keyframes apung {
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* Dipakai saat isi berganti (tab, cerita, topik) */
+.ganti {
+  animation: naik .45s var(--mulus) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

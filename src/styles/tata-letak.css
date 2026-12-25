@@ -1,0 +1,264 @@
+/* Header, bagian halaman, dan footer */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px var(--tepi);
+  background: var(--navy);
+  color: #fff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+}
+
+.logo img {
+  display: block;
+  height: 46px;
+}
+
+.teks-logo {
+  padding-left: 12px;
+  border-left: 2px solid var(--kaca-gelap);
+  font-size: 1rem;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.dd {
+  position: relative;
+  padding: 6px 0;
+}
+
+.dd>a {
+  display: block;
+  padding: 8px 14px;
+  border-radius: 99px;
+  transition: background-color .3s, color .3s;
+}
+
+.dd>a:hover {
+  background: #ffffff14;
+}
+
+.dd>a.di-sini {
+  background: #ffffff14;
+  color: var(--kuning);
+}
+
+.dd-isi {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 230px;
+  padding: 8px;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--laut);
+  box-shadow: 0 18px 36px #0003;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: .25s var(--mulus);
+}
+
+.dd:hover .dd-isi,
+.dd:focus-within .dd-isi {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.dd-isi a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  transition: background-color .25s, color .25s;
+}
+
+.dd-isi a:hover {
+  background: #edf1f8;
+  color: var(--laut);
+}
+
+.hubungi {
+  margin-left: 10px;
+  padding: 9px 22px;
+  border-radius: 99px;
+  background: var(--kuning);
+  color: var(--laut);
+}
+
+header .burger,
+nav .bahasa {
+  border-color: #ffffff80;
+}
+
+header .burger {
+  display: none;
+}
+
+nav .bahasa {
+  padding: 4px 14px;
+}
+
+.bagian {
+  padding: var(--ruang) var(--tepi);
+}
+
+.putih {
+  background: #fff;
+}
+
+.gelap {
+  background: var(--laut);
+  color: #fff;
+}
+
+.judul {
+  margin-bottom: 32px;
+}
+
+.judul::after {
+  content: '';
+  display: block;
+  width: 56px;
+  height: 5px;
+  margin-top: 14px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, var(--laut) 60%, var(--kuning) 60%);
+}
+
+.judul em {
+  display: inline-block;
+  vertical-align: middle;
+  padding: 4px 12px;
+  border-radius: 99px;
+  background: var(--kuning);
+  color: var(--laut);
+  font: 600 .8rem Figtree, sans-serif;
+}
+
+.gelap .judul::after {
+  background: linear-gradient(90deg, var(--kaca) 60%, var(--kuning) 60%);
+}
+
+.halaman {
+  min-height: 70vh;
+  animation: pudar .4s ease both;
+}
+
+footer {
+  padding: 64px var(--tepi) 32px;
+  background: var(--navy);
+  border-top: 5px solid var(--kaca-gelap);
+  color: #fff;
+}
+
+.kolom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 32px;
+  margin-bottom: 36px;
+}
+
+.kolom a {
+  display: block;
+  width: fit-content;
+  padding: 3px 0;
+  transition: translate .3s var(--mulus), color .3s;
+}
+
+.kolom a:hover {
+  translate: 5px 0;
+  color: var(--kuning);
+}
+
+footer small {
+  display: block;
+  padding-top: 24px;
+  border-top: 1px solid #ffffff1f;
+  color: #cbd5e1;
+}
+
+@media (max-width: 1100px) {
+  header .burger {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding-top: 16px;
+  }
+
+  .dd {
+    width: 100%;
+    padding: 0;
+    border-bottom: 1px solid #ffffff1f;
+  }
+
+  nav.buka {
+    display: flex;
+    max-height: calc(100dvh - 90px);
+    overflow-y: auto;
+    animation: pudar .3s ease;
+  }
+
+  .dd>a {
+    padding: 10px 0;
+  }
+
+  .dd>a.di-sini,
+  .dd>a:hover {
+    background: none;
+  }
+
+  .dd-isi {
+    position: static;
+    min-width: 0;
+    padding: 0 0 0 16px;
+    background: none;
+    color: #cbd5e1;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: none;
+  }
+
+  .dd-isi a {
+    padding: 8px 0;
+  }
+
+  .hubungi {
+    margin: 8px 0 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .logo img {
+    height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .teks-logo {
+    display: none;
+  }
+}

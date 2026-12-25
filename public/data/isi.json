@@ -1,0 +1,601 @@
+{
+  "beasiswa": {
+    "formulir": {
+      "daftar": "https://forms.gle/zMpP2WTmxHEh9ZVL6",
+      "pencairan": "https://forms.gle/ajgNf8jk5HVm5hug6"
+    },
+    "jalur": {
+      "Calon mahasiswa S1": {
+        "syarat": [
+          "Siswa aktif semester akhir SMA/sederajat",
+          "Nilai rata-rata minimal 7,00 untuk IPA, IPS, dan Matematika",
+          "Usia belum 20 tahun saat menerima beasiswa"
+        ],
+        "berkas": [
+          "Formulir beasiswa A.1",
+          "Fotokopi KTP dan kartu pelajar yang masih berlaku",
+          "Fotokopi ijazah dan transkrip nilai terbaru",
+          "Surat pernyataan akan mengajukan beasiswa ke Bank Dinar",
+          "Surat rekomendasi kepala sekolah",
+          "Daftar riwayat hidup dan motivation letter berbahasa Indonesia (A4, maks. 2 halaman, Arial/Calibri 11, spasi 1,5)",
+          "SKTM dari kelurahan jika berasal dari keluarga pra sejahtera",
+          "Fotokopi berkas prestasi lainnya, jika ada",
+          "Fotokopi slip gaji atau surat pernyataan penghasilan orang tua",
+          "Pas foto berwarna terbaru 3x4, 1 lembar"
+        ]
+      },
+      "Mahasiswa S1": {
+        "syarat": [
+          "Aktif kuliah (tidak cuti), minimal 40 SKS atau 3 semester",
+          "IPK minimal 3,00, atau 2,75 bagi yang berprestasi di seni, olahraga, dan keagamaan",
+          "Usia belum 24 tahun saat menerima beasiswa"
+        ],
+        "berkas": [
+          "Formulir beasiswa A.2",
+          "Fotokopi KTP dan KTM yang masih berlaku, masing-masing 1 lembar",
+          "Fotokopi KHS dan transkrip nilai terbaru",
+          "Surat pernyataan tidak memperoleh beasiswa atau bantuan dari lembaga lain",
+          "Rekomendasi bagian kemahasiswaan fakultas, ditandatangani Wakil Dekan bidang kemahasiswaan, alumni, dan kewirausahaan",
+          "Daftar riwayat hidup dan motivation letter berbahasa Indonesia (A4, maks. 2 halaman, Arial/Calibri 11, spasi 1,5)",
+          "SKTM dari kelurahan jika berasal dari keluarga pra sejahtera",
+          "Fotokopi berkas prestasi lainnya, jika ada",
+          "Fotokopi slip gaji atau surat pernyataan penghasilan orang tua",
+          "Pas foto berwarna terbaru 3x4, 1 lembar"
+        ]
+      },
+      "Mahasiswa S2": {
+        "syarat": [
+          "Telah menyelesaikan S1 dengan IPK minimal 3,00",
+          "Usia tidak lebih dari 27 tahun"
+        ],
+        "berkas": [
+          "Formulir pendaftaran beasiswa",
+          "Fotokopi KTP dan KTM yang masih berlaku, masing-masing 1 lembar",
+          "Fotokopi KHS dan transkrip nilai terbaru",
+          "Surat pernyataan tidak memperoleh beasiswa atau bantuan dari lembaga lain",
+          "Rekomendasi bagian kemahasiswaan fakultas, ditandatangani Wakil Dekan bidang kemahasiswaan, alumni, dan kewirausahaan",
+          "Daftar riwayat hidup dan motivation letter berbahasa Indonesia (A4, maks. 2 halaman, Arial/Calibri 11, spasi 1,5)",
+          "SKTM dari kelurahan jika berasal dari keluarga pra sejahtera",
+          "Fotokopi berkas prestasi lainnya, jika ada",
+          "Fotokopi slip gaji atau surat pernyataan penghasilan orang tua",
+          "Pas foto berwarna terbaru 3x4, 1 lembar"
+        ]
+      }
+    },
+    "manfaat": [
+      [
+        "4 tahun",
+        "Bantuan biaya pendidikan S1"
+      ],
+      [
+        "2 tahun",
+        "Bantuan biaya pendidikan S2"
+      ],
+      [
+        "Komunitas",
+        "Berkegiatan bersama Generasi NTB Bersinar"
+      ]
+    ],
+    "umum": [
+      "Tidak sedang menerima beasiswa lain atau berada dalam ikatan dinas lembaga/instansi lain",
+      "Berpengalaman dalam aktivitas sosial yang bermanfaat bagi masyarakat dan lingkungan",
+      "Bersedia aktif mengelola komunitas Generasi NTB Bersinar dan mengikuti kegiatan Bank Dinar",
+      "Diutamakan: keluarga karyawan group perusahaan, keluarga pra sejahtera, serta berprestasi di olahraga, seni, atau keagamaan (juara 1–3 tingkat kabupaten)"
+    ]
+  },
+  "kabar": {
+    "berita": [
+      [
+        "Beasiswa",
+        "Program Generasi NTB Bersinar",
+        "Beasiswa Bank Dinar untuk mahasiswa S1 dan S2.",
+        "#beasiswa"
+      ],
+      [
+        "Contoh kegiatan",
+        "Judul kegiatan sosial",
+        "Tulis ringkasan kegiatan, tanggal, dan lokasinya di sini."
+      ],
+      [
+        "Contoh berita",
+        "Judul berita terbaru",
+        "Tulis ringkasan berita Bank Dinar di sini."
+      ]
+    ],
+    "edukasi": [
+      [
+        "Apa itu akad mudharabah?",
+        "Kerja sama antara pemilik dana dan pengelola dana. Keuntungan dibagi sesuai nisbah yang disepakati di awal."
+      ],
+      [
+        "Apa itu akad murabahah?",
+        "Jual beli dengan harga pokok dan margin keuntungan yang diberitahukan dan disepakati di awal."
+      ],
+      [
+        "Cara menjaga keamanan rekening",
+        "Jangan bagikan PIN, kata sandi, atau OTP kepada siapa pun, termasuk orang yang mengaku petugas bank."
+      ]
+    ],
+    "kisah": [
+      [
+        "Nama nasabah",
+        "Jenis usaha, lokasi",
+        "Ceritakan awal usaha, dukungan yang diterima, dan hasilnya."
+      ],
+      [
+        "Nama nasabah",
+        "Jenis usaha, lokasi",
+        "Gunakan cerita asli dan minta izin nasabah sebelum ditayangkan."
+      ]
+    ]
+  },
+  "kantor": {
+    "daftarKantor": [
+      {
+        "jenis": "Pusat",
+        "nama": "Kantor Pusat",
+        "alamat": "Jalan Sriwijaya No.394 Blok X-XI Mataram, NTB",
+        "telp": "(0370) 626777",
+        "fax": "(0370) 636963",
+        "peta": "https://maps.app.goo.gl/5hCpJknkgvQqQpDi6"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Aikmel",
+        "alamat": "Jalan Raya Labuhan Lombok Timur, NTB",
+        "telp": "(0376) 23065",
+        "fax": "(0376) 23473",
+        "peta": "https://maps.app.goo.gl/b2HXi6W2PqyDeczFA"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Keruak",
+        "alamat": "Jalan Raya Keruak Lombok Timur, NTB",
+        "telp": "(0370) 2922688",
+        "fax": "(0376) 2921566",
+        "peta": "https://maps.app.goo.gl/zXApLwzp9HdgJi748"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Terara",
+        "alamat": "Jalan Raya Terara Lombok Timur, NTB",
+        "telp": "(0370) 632764",
+        "fax": "(0370) 632762",
+        "peta": "https://maps.app.goo.gl/n2xDMP2bhq8P5aw28"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Sumbawa",
+        "alamat": "Jalan Garuda I, Sumbawa Besar, NTB",
+        "telp": "(0371) 2620392",
+        "peta": "https://maps.app.goo.gl/Gfku4zTLwjPEn2T87"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Bima",
+        "alamat": "Jalan Soekarno Hatta No.26 Komplek Pertokoan Sultan Graha, Kota Bima",
+        "telp": "(0374) 6192898",
+        "peta": "https://maps.app.goo.gl/ni2hrk2LgZt4twmn8"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Praya",
+        "alamat": "Jalan Pahlawan No.09 Leneng, Praya Kab. Lombok Tengah",
+        "telp": "08199909898",
+        "peta": "https://maps.app.goo.gl/JYR9Hs637wy323s57"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Dompu",
+        "alamat": "Jalan Ahmad Yani, Kel. Dorotangga Kec. Dompu Kab. Dompu",
+        "telp": "081977028989",
+        "peta": "https://maps.app.goo.gl/TTMZjnxJCR9ngxbE6"
+      },
+      {
+        "jenis": "Cabang",
+        "nama": "Kantor Cabang Tente",
+        "alamat": "Jl. Lintas Tente, Tente, Kec. Woha, Kabupaten Bima, Nusa Tenggara Barat",
+        "peta": "https://maps.app.goo.gl/CucaCvBbWW1vxtAQ9"
+      },
+      {
+        "jenis": "Sentra Keuangan Khusus",
+        "nama": "Kantor Sentra Keuangan Khusus Wera",
+        "alamat": "Jl. Lintas Tawali, Kec. Wera, Kabupaten Bima, Nusa Tenggara Barat",
+        "titik": "-8.3401111,118.9223333",
+        "peta": "https://www.google.com/maps/place/8%C2%B020'24.4%22S+118%C2%B055'20.4%22E/@-8.3401111,118.917457,17z/data=!3m1!4b1!4m10!1m5!3m4!2zOMKwMjAnMjQuNCJTIDExOMKwNTUnMjAuNCJF!8m2!3d-8.3401108!4d118.9223251!3m3!8m2!3d-8.3401111!4d118.9223333?hl=id&entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D"
+      },
+      {
+        "jenis": "Sentra Keuangan Khusus",
+        "nama": "Kantor Sentra Keuangan Khusus Sape",
+        "alamat": "Jl. Pelabuhan Sape, Kec. Sape, Kabupaten Bima, Nusa Tenggara Barat",
+        "titik": "-8.572612762451172,118.99395751953125",
+        "peta": "https://www.google.com/maps?q=-8.572612762451172,118.99395751953125&z=17&hl=id"
+      },
+      {
+        "jenis": "Sentra Keuangan Khusus",
+        "nama": "Kantor Sentra Keuangan Khusus Sila",
+        "alamat": "Jl. Lintas Sumbawa-Bima, Sila, Kec. Bolo, Kabupaten Bima, Nusa Tenggara Barat",
+        "titik": "-8.506176,118.6215057",
+        "peta": "https://www.google.com/maps/place/8%C2%B030'22.2%22S+118%C2%B037'17.4%22E/@-8.506176,118.6189308,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-8.506176!4d118.6215057?hl=id&entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D"
+      },
+      {
+        "jenis": "Kas",
+        "nama": "Kantor Kas Tanjung",
+        "alamat": "Jalan Raya Tanjung - Lombok Utara",
+        "telp": "(0370) 61303422",
+        "fax": "(0370) 6130409",
+        "peta": "https://maps.app.goo.gl/kuN2QbZpsFpkpeAD8"
+      },
+      {
+        "jenis": "Kas",
+        "nama": "Kantor Kas Labuhan Lombok",
+        "alamat": "Jalan Raya Sambelia, Lombok Timur",
+        "telp": "(0370) 22582",
+        "fax": "(0370) 21964",
+        "peta": "https://maps.app.goo.gl/4rJyHM6jQDmxJKHx6"
+      },
+      {
+        "jenis": "Kas",
+        "nama": "Kantor Kas Gerung",
+        "alamat": "Jl. Soekarno - Hatta, Gerung Utara, Kec. Gerung, Kabupaten Lombok Barat, Nusa Tenggara Barat",
+        "peta": "https://maps.app.goo.gl/ay53vHSuBTi4oGpM9"
+      }
+    ],
+    "jenisKantor": [
+      "Semua",
+      "Pusat",
+      "Cabang",
+      "Sentra Keuangan Khusus",
+      "Kas"
+    ]
+  },
+  "kontak": {
+    "kontak": {
+      "whatsapp": {
+        "nomor": "0817-7022-8989",
+        "url": "https://wa.me/6281770228989"
+      },
+      "telepon": {
+        "nomor": "(0370) 626777",
+        "url": "tel:+62370626777"
+      },
+      "alamat": "Jalan Sriwijaya No. 394 Blok X-XI, Mataram",
+      "situs": "bprsdinarashri.co.id"
+    }
+  },
+  "navigasi": {
+    "menuKaki": {
+      "Menu": [
+        [
+          "Tentang kami",
+          "tentang"
+        ],
+        [
+          "Peduli",
+          "csr"
+        ],
+        [
+          "Informasi",
+          "informasi"
+        ],
+        [
+          "Karir",
+          "karir"
+        ],
+        [
+          "Kantor cabang",
+          "kantor"
+        ],
+        [
+          "Hubungi kami",
+          "kontak"
+        ],
+        [
+          "Kebijakan privasi",
+          "privasi"
+        ]
+      ],
+      "Produk": [
+        [
+          "Tabungan",
+          "produk"
+        ],
+        [
+          "Deposito",
+          "deposito"
+        ],
+        [
+          "Pembiayaan",
+          "produk"
+        ]
+      ]
+    },
+    "menuUtama": [
+      {
+        "judul": "Tentang Kami",
+        "tujuan": "tentang",
+        "aktif": [
+          "tentang",
+          "privasi"
+        ],
+        "sub": [
+          [
+            "Profil & sejarah",
+            "tentang"
+          ],
+          [
+            "Visi & misi",
+            "visi"
+          ],
+          [
+            "Budaya kerja",
+            "budaya"
+          ],
+          [
+            "Penghargaan",
+            "penghargaan"
+          ],
+          [
+            "Kantor cabang",
+            "kantor"
+          ],
+          [
+            "Kebijakan privasi",
+            "privasi"
+          ]
+        ]
+      },
+      {
+        "judul": "Produk",
+        "tujuan": "produk",
+        "aktif": [
+          "layanan"
+        ],
+        "sub": [
+          [
+            "Daftar produk",
+            "produk"
+          ],
+          [
+            "Deposito Dinar Ashri",
+            "deposito"
+          ],
+          [
+            "Simulasi tabungan",
+            "simulasi"
+          ],
+          [
+            "Buka rekening",
+            "rekening"
+          ]
+        ]
+      },
+      {
+        "judul": "Peduli",
+        "tujuan": "csr",
+        "aktif": [
+          "csr",
+          "beasiswa"
+        ],
+        "sub": [
+          [
+            "CSR & zakat",
+            "csr"
+          ],
+          [
+            "Bukti penyaluran",
+            "bukti"
+          ],
+          [
+            "Beasiswa",
+            "beasiswa"
+          ]
+        ]
+      },
+      {
+        "judul": "Informasi",
+        "tujuan": "informasi",
+        "aktif": [
+          "informasi"
+        ],
+        "sub": [
+          [
+            "Berita & kegiatan",
+            "berita"
+          ],
+          [
+            "Edukasi",
+            "edukasi"
+          ],
+          [
+            "Kisah sukses",
+            "kisah"
+          ]
+        ]
+      },
+      {
+        "judul": "Karir",
+        "tujuan": "karir",
+        "aktif": [
+          "karir"
+        ],
+        "sub": []
+      }
+    ]
+  },
+  "produk": {
+    "langkahRekening": [
+      [
+        "Siapkan KTP",
+        "Pastikan data dan foto KTP terbaca jelas."
+      ],
+      [
+        "Datang ke kantor",
+        "Petugas kami membantu pengisian formulir."
+      ],
+      [
+        "Mulai menabung",
+        "Setor pertama di kantor Bank Dinar."
+      ]
+    ],
+    "rincianDeposito": {
+      "Keunggulan": [
+        "Bagi hasil dihitung berdasarkan jumlah bulan sebenarnya dalam 1 tahun (12 bulan)",
+        "Jangka waktu 1, 3, 6, atau 12 bulan",
+        "Dapat diperpanjang otomatis saat jatuh tempo",
+        "Bagi hasil dapat ditarik setiap bulan"
+      ],
+      "Fasilitas": [
+        "Perpanjangan otomatis pada saat jatuh tempo",
+        "Deposito dapat menjadi agunan pembiayaan: kebutuhan terpenuhi dengan cepat dan mudah, deposito tetap menghasilkan bagi hasil"
+      ],
+      "Persyaratan": [
+        "Memiliki rekening tabungan di Bank Dinar",
+        "Minimum penempatan Rp500.000",
+        "Perorangan (WNI): E-KTP",
+        "Perusahaan: E-KTP pengurus atau pejabat berwenang, NPWP, akta pendirian dan perubahan terakhir",
+        "Biaya meterai saat pembukaan sesuai ketentuan",
+        "Bagi hasil dikenakan pajak sesuai ketentuan"
+      ]
+    },
+    "unggulDeposito": [
+      [
+        "Mudah",
+        "Cukup E-KTP dengan deposito minimal Rp500.000, tersedia layanan antar-jemput ke tempat nasabah."
+      ],
+      [
+        "Menguntungkan",
+        "Bagi hasil kompetitif agar investasi Anda lebih cepat berkembang, dan dapat ditarik setiap bulan."
+      ],
+      [
+        "Aman & tepercaya",
+        "Dijamin Lembaga Penjamin Simpanan (LPS) hingga Rp2 miliar per nasabah, sesuai ketentuan LPS."
+      ],
+      [
+        "Menentramkan",
+        "Dikelola sesuai syariah untuk usaha halal, sebagian hasil usaha bank digunakan untuk bantuan sosial."
+      ]
+    ]
+  },
+  "profil": {
+    "budaya": [
+      [
+        "Amanah",
+        "Menjaga kepercayaan nasabah."
+      ],
+      [
+        "Profesional",
+        "Bekerja teliti dan bertanggung jawab."
+      ],
+      [
+        "Melayani",
+        "Ramah, cepat, dan jelas."
+      ],
+      [
+        "Kerja sama",
+        "Saling mendukung mencapai tujuan."
+      ]
+    ],
+    "keunggulan": [
+      [
+        "Prinsip syariah",
+        "Akad jelas dan disepakati di awal."
+      ],
+      [
+        "Diawasi OJK",
+        "Berizin dan diawasi Otoritas Jasa Keuangan."
+      ],
+      [
+        "Peserta LPS",
+        "Peserta program penjaminan LPS."
+      ],
+      [
+        "Dekat dengan NTB",
+        "Berkantor pusat di Mataram."
+      ]
+    ],
+    "misi": [
+      "Melayani dengan prinsip syariah secara amanah.",
+      "Mendukung usaha masyarakat melalui pembiayaan produktif.",
+      "Memberi manfaat sosial bagi daerah."
+    ],
+    "programSosial": [
+      [
+        "Pendidikan",
+        "Beasiswa Generasi NTB Bersinar untuk mahasiswa S1 dan S2."
+      ],
+      [
+        "Pemberdayaan ekonomi",
+        "Contoh: isi program pendampingan usaha."
+      ],
+      [
+        "Bantuan sosial",
+        "Contoh: isi bantuan bencana, rumah ibadah, atau santunan."
+      ]
+    ],
+    "sejarah": [
+      "PT BPRS Dinar Ashri (Bank Dinar) adalah lembaga keuangan milik swasta yang berkedudukan di Nusa Tenggara Barat. Kami hadir untuk membantu masyarakat dan pemerintah memajukan perekonomian serta mengatasi masalah sosial.",
+      "Didirikan dengan akta Notaris Fikry Said, S.H., Nomor 26 tanggal 15 April 2006. Perubahan terakhir dengan akta Nomor 22 tanggal 5 Februari 2021 di depan Notaris Syarifa Adam Baswedan, S.H., disahkan Menteri Hukum dan HAM RI melalui SK Nomor AHU-AH.01.03.0092435 Tahun 2021.",
+      "Beroperasi sejak 26 Juli 2006 dengan Ibu Pudji Nastiti Budijanti selaku direktur utama. Kantor pertama di Jalan Sriwijaya No. 394 Blok X-XI, Mataram, hingga kini menjadi kantor pusat.",
+      "Produk dan layanan unggulan kami tersedia di semua kantor Bank Dinar di Nusa Tenggara Barat."
+    ],
+    "tahapKarir": [
+      [
+        "1. Lamar",
+        "Kirim berkas sesuai pengumuman lowongan."
+      ],
+      [
+        "2. Seleksi",
+        "Administrasi, tes, dan wawancara."
+      ],
+      [
+        "3. Bergabung",
+        "Orientasi dan pelatihan kerja."
+      ]
+    ],
+    "tanyaJawab": [
+      [
+        "Bagaimana cara membuka rekening?",
+        "Siapkan KTP, lalu datang ke kantor Bank Dinar."
+      ],
+      [
+        "Apakah Bank Dinar bank syariah?",
+        "Ya, Bank Dinar adalah BPR Syariah."
+      ],
+      [
+        "Bagaimana mengajukan pembiayaan?",
+        "Hubungi WhatsApp atau kantor terdekat untuk syarat dan simulasi."
+      ]
+    ],
+    "visi": "Menjadi bank syariah tepercaya yang memajukan perekonomian masyarakat Nusa Tenggara Barat.",
+    "zakat": [
+      "Rp1,6 miliar",
+      "Zakat perusahaan tahun 2025 yang disalurkan Bank Dinar, dengan fokus pada pemberdayaan ekonomi."
+    ]
+  },
+  "privasi": {
+    "judul": "Kebijakan privasi",
+    "bagian": [
+      [
+        "Data yang dikumpulkan",
+        "Website ini tidak menyediakan pendaftaran akun. Data pribadi hanya Anda berikan saat menghubungi kami atau mengisi formulir, misalnya formulir beasiswa."
+      ],
+      [
+        "Penggunaan data",
+        "Data dipakai untuk menjawab pertanyaan, memproses pengajuan, dan memenuhi kewajiban hukum, sesuai Undang-Undang Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi."
+      ],
+      [
+        "Layanan pihak ketiga",
+        "Website ini memakai Google Maps, Google Forms, WhatsApp, serta layanan kurs dan gambar bendera. Penyedia tersebut memiliki kebijakan privasi masing-masing."
+      ],
+      [
+        "Penyimpanan di perangkat",
+        "Pilihan bahasa disimpan di peramban Anda."
+      ],
+      [
+        "Hak Anda",
+        "Anda dapat meminta akses, perbaikan, atau penghapusan data pribadi sesuai ketentuan yang berlaku dengan menghubungi kantor Bank Dinar."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "layanan": [
+    {
+      "judul": "Tabungan",
+      "teks": "Pengelolaan sesuai prinsip syariah",
+      "kategori": "Simpanan",
+      "pil": "Syariah",
+      "foto": "/layanan/Growing_Saving.png",
+      "poin": [
+        "Pengelolaan sesuai prinsip syariah",
+        "Setoran dan penarikan di kantor Bank Dinar",
+        "Cocok untuk kebutuhan harian dan rencana"
+      ]
+    },
+    {
+      "judul": "Deposito",
+      "teks": "Simpanan berjangka dengan bagi hasil",
+      "kategori": "Simpanan",
+      "pil": "Mulai Rp500.000",
+      "foto": "/layanan/Smiling_Profesional.png",
+      "poin": [
+        "Simpanan berjangka dengan bagi hasil",
+        "Pilihan jangka waktu",
+        "Nisbah disepakati di awal"
+      ]
+    },
+    {
+      "judul": "Pembiayaan",
+      "teks": "Akad sesuai prinsip syariah",
+      "kategori": "Pembiayaan",
+      "pil": "Syariah",
+      "foto": "/layanan/home_finance.png",
+      "poin": [
+        "Akad sesuai prinsip syariah",
+        "Untuk usaha dan kebutuhan keluarga",
+        "Angsuran dijelaskan sebelum akad"
+      ]
+    }
+  ],
+  "produk": [
+    {
+      "judul": "Tabungan",
+      "teks": "Simpanan untuk kebutuhan harian dan rencana keluarga.",
+      "kategori": "Simpanan",
+      "pil": "Syariah",
+      "foto": "/layanan/Coin.png"
+    },
+    {
+      "judul": "Deposito",
+      "teks": "Simpanan berjangka dengan bagi hasil sesuai nisbah.",
+      "kategori": "Simpanan",
+      "pil": "Mulai Rp500.000",
+      "foto": "/layanan/Smiling_Woman.png"
+    },
+    {
+      "judul": "Pembiayaan modal kerja",
+      "teks": "Untuk perdagangan, pertanian, perikanan, dan usaha produktif lain.",
+      "kategori": "Pembiayaan",
+      "pil": "Syariah",
+      "foto": "/layanan/Optimistic_Market.png"
+    },
+    {
+      "judul": "Pembiayaan investasi",
+      "teks": "Untuk pengembangan aset dan kapasitas usaha.",
+      "kategori": "Pembiayaan",
+      "pil": "Syariah",
+      "foto": "/layanan/Growing_Saving.png"
+    },
+    {
+      "judul": "Pembiayaan konsumtif",
+      "teks": "Untuk kebutuhan keluarga sesuai prinsip syariah.",
+      "kategori": "Pembiayaan",
+      "pil": "Syariah",
+      "foto": "/layanan/home.png"
+    }
+  ]
+}

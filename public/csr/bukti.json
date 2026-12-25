@@ -1,0 +1,23 @@
+[
+  {
+    "foto": "/csr/foto1.jpg",
+    "jenis": "Zakat",
+    "judul": "Judul kegiatan 1",
+    "info": "Tanggal · Lokasi",
+    "ket": "Tulis bentuk bantuan, jumlah penerima, dan nilainya."
+  },
+  {
+    "foto": "/csr/foto2.jpg",
+    "jenis": "Bantuan sosial",
+    "judul": "Judul kegiatan 2",
+    "info": "Tanggal · Lokasi",
+    "ket": "Tulis bentuk bantuan, jumlah penerima, dan nilainya."
+  },
+  {
+    "foto": "/csr/foto3.jpg",
+    "jenis": "Pendidikan",
+    "judul": "Judul kegiatan 3",
+    "info": "Tanggal · Lokasi",
+    "ket": "Tulis bentuk bantuan, jumlah penerima, dan nilainya."
+  }
+]

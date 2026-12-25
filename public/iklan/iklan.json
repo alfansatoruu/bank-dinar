@@ -1,0 +1,23 @@
+[
+  {
+    "judul": "Beasiswa Generasi NTB Bersinar",
+    "teks": "Untuk calon mahasiswa dan mahasiswa S1/S2.",
+    "tombol": "Lihat beasiswa",
+    "tautan": "#beasiswa",
+    "gambar": "/iklan/Monochrome Money and Education Illustration.png"
+  },
+  {
+    "judul": "Deposito Dinar Ashri",
+    "teks": "Penempatan mulai Rp500.000 dengan bagi hasil sesuai syariah.",
+    "tombol": "Lihat deposito",
+    "tautan": "#deposito",
+    "gambar": "/iklan/Monochrome Bank Vault Illustration.png"
+  },
+  {
+    "judul": "Buka rekening tabungan",
+    "teks": "Siapkan KTP, lalu datang ke kantor Bank Dinar.",
+    "tombol": "Lihat caranya",
+    "tautan": "#rekening",
+    "gambar": "/iklan/Wallet Bank Card and Coins.png"
+  }
+]

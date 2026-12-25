@@ -1,0 +1,299 @@
+/* Komponen yang dipakai ulang: tombol, kartu, pilihan, daftar, panel */
+.tombol {
+  display: inline-block;
+  margin: 0 12px 12px 0;
+  padding: 13px 28px;
+  border: 2px solid var(--kuning);
+  border-radius: 99px;
+  background: var(--kuning);
+  color: var(--laut);
+  font-weight: 600;
+  transition: transform .3s var(--mulus), box-shadow .3s, background-color .3s;
+}
+
+.tombol:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px #0b143326;
+}
+
+.tombol.garis {
+  background: none;
+  border-color: #ffffff70;
+  color: #fff;
+}
+
+.tombol.garis:hover {
+  background: #ffffff14;
+}
+
+.tautan {
+  color: var(--laut);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  padding: 8px 24px;
+  border: 2px solid var(--tepi-kaca);
+  border-radius: 99px;
+  background: none;
+  color: inherit;
+  transition: transform .3s var(--mulus), background-color .3s, color .3s, border-color .3s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+.pilihan {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.pilihan.tengah {
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.pilihan button {
+  font-weight: 600;
+}
+
+
+/* Permukaan putih: satu aturan untuk semua kartu */
+.kartu-isi,
+.panel,
+.kl,
+.galeri figure,
+.bsw-manfaat div,
+.majalah article,
+.cerita figure,
+.kantor-peta,
+.app-menu {
+  border: 1px solid var(--garis);
+  background: #fff;
+  box-shadow: var(--bayang);
+}
+
+/* Kaca lembut: pilihan aktif, centang, nomor, inisial */
+.pilihan [aria-pressed='true'],
+.kurs-daftar button[aria-pressed='true'],
+.kantor-daftar button[aria-pressed='true'],
+.daftar-cek li::before,
+.langkah li::before,
+.cerita figcaption i,
+.bsw-kaki {
+  border: 1px solid var(--laut);
+  background: var(--kaca);
+  color: var(--laut);
+  box-shadow: var(--bayang-kaca);
+}
+
+.daftar-cek li::before,
+.langkah li::before,
+.cerita figcaption i,
+.bsw-kaki {
+  border-color: var(--tepi-kaca);
+}
+
+/* Hanya kartu yang bisa diklik yang terangkat saat disorot */
+.grid-kartu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 22px;
+}
+
+.kartu-isi {
+  padding: 28px;
+  border-radius: var(--radius);
+}
+
+.kartu-isi h3 {
+  color: var(--laut);
+}
+
+.kartu-isi p {
+  color: var(--teks-lembut);
+}
+
+a.kartu-isi {
+  display: flex;
+  flex-direction: column;
+  transition: transform .4s var(--mulus), box-shadow .4s, border-color .4s;
+}
+
+a.kartu-isi:hover {
+  transform: translateY(-4px);
+  border-color: var(--laut);
+  box-shadow: var(--bayang-angkat);
+}
+
+a.kartu-isi b {
+  margin-top: auto;
+  padding-top: 18px;
+  color: var(--laut);
+}
+
+.panel {
+  padding: 32px;
+  border-radius: var(--radius);
+}
+
+.daftar-cek,
+.daftar-nomor {
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.daftar-cek li,
+.daftar-nomor li {
+  position: relative;
+  padding: 12px 0 12px 40px;
+  border-bottom: 1px solid var(--garis);
+}
+
+.daftar-cek li::before,
+.daftar-nomor li::before {
+  position: absolute;
+  left: 0;
+  top: 14px;
+  display: grid;
+  place-items: center;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+.daftar-cek li::before {
+  content: '✓';
+}
+
+.daftar-nomor {
+  counter-reset: urut;
+}
+
+.daftar-nomor li {
+  counter-increment: urut;
+}
+
+.daftar-nomor li::before {
+  content: counter(urut);
+  background: var(--kuning);
+  color: var(--laut);
+}
+
+.ajakan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 44px;
+  border-radius: var(--radius-besar);
+  background: radial-gradient(420px circle at 90% 0, var(--kaca-gelap), transparent 70%), var(--navy);
+  color: #fff;
+}
+
+.ajakan .tombol {
+  margin: 0;
+}
+
+.sorot {
+  margin: 0 0 24px;
+  padding: 36px;
+  border-left: 10px solid var(--kuning);
+  border-radius: var(--radius);
+  background: var(--laut);
+  color: #fff;
+}
+
+.sorot strong {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  color: var(--kuning);
+}
+
+.grid-kartu+.sorot {
+  margin: 28px 0 0;
+}
+
+.grid-kartu+.tombol {
+  margin-top: 28px;
+}
+
+details {
+  max-width: 800px;
+  border-bottom: 1px solid var(--garis);
+  padding: 18px 0;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1.15rem;
+  transition: color .3s;
+}
+
+summary:hover,
+details[open] summary {
+  color: var(--laut);
+}
+
+details p {
+  padding-top: 10px;
+  animation: naik .35s var(--mulus) both;
+}
+
+@media (max-width: 760px) {
+
+  .panel,
+  .ajakan,
+  .sorot {
+    padding: 24px;
+  }
+}
+
+/* ---------- Layar memuat ---------- */
+.memuat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 24px;
+  background: var(--navy);
+  /* logo dipakai di latar gelap, sama seperti header */
+}
+
+.memuat img {
+  height: clamp(44px, 12vw, 60px);
+}
+
+.memuat strong {
+  padding-left: 14px;
+  border-left: 2px solid var(--kaca-gelap);
+  font-size: clamp(1.3rem, 6vw, 2rem);
+  white-space: nowrap;
+  background: linear-gradient(100deg, #fff 40%, var(--kuning) 50%, #fff 60%) 0 0 / 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: kilat 1.6s linear infinite;
+}
+
+@keyframes kilat {
+  from {
+    background-position: 100% 0;
+  }
+
+  to {
+    background-position: -67% 0;
+  }
+}
